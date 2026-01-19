@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <button onclick="displayTime()" >what says the time?</button>
+    <button onclick="clearTime()">clear</button> -->
+    <p id="demo"></p>
+    <p id="west"></p>
+
+    <script>
+
+        const cars = ["saab", "volvo", "BMW"];
+        document.getElementById('west').innerHTML = cars[0] + cars[1] + cars[2];
+
+
+        const car = ["saab", "volvo", "BMW"];
+        document.getElementById('demo').innerHTML = `${cars[0]}  ${cars[1]}  ${cars[2]}` ;
+
+//         const firstName = "john";
+//         const lastName = "doe";
+
+//         const result = `${firstName} ${lastName}` ;
+//         document.getElementById('demo').innerHTML = result;
+
+//         function displayTime() {
+//             const element = document.getElementById("demo");
+//             element.innerHTML = Date();
+//             element.style.color = "red";
+
+//         }
+
+//         function clearTime() {
+//   document.getElementById("demo").innerHTML = '' 
+//         }
+    </script>
+</body>
+</html>
